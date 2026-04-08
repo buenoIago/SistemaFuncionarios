@@ -1,0 +1,14 @@
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\bin\Debug\net10.0\SistemaFuncionarios.ConsoleApp.exe
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\bin\Debug\net10.0\SistemaFuncionarios.ConsoleApp.deps.json
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\bin\Debug\net10.0\SistemaFuncionarios.ConsoleApp.runtimeconfig.json
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\bin\Debug\net10.0\SistemaFuncionarios.ConsoleApp.dll
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\bin\Debug\net10.0\SistemaFuncionarios.ConsoleApp.pdb
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.AssemblyInfo.cs
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.dll
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\refint\SistemaFuncionarios.ConsoleApp.dll
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.pdb
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\SistemaFuncionarios.ConsoleApp.genruntimeconfig.cache
+C:\Users\Cliente\Desktop\AcademiaProgramador\CHATGPT\SistemaFuncionarios\SistemaFuncionarios.ConsoleApp\obj\Debug\net10.0\ref\SistemaFuncionarios.ConsoleApp.dll
